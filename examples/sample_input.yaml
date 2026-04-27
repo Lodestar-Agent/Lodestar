@@ -1,0 +1,8 @@
+product: "AI agent that processes insurance claims end-to-end via document ingestion, policy lookup, and adjudication"
+current_pricing: "$500/seat/month, ~$30K average ACV"
+replaces: "2 FTE claims adjusters per 1000 claims/month"
+unit_cost_per_job: 0.40
+status_quo_cost: "$120K/yr per FTE; offshore BPO at $40K/yr"
+sales_motion: "enterprise"
+has_existing_customers: true
+extra_context: "Customers are mid-size US P&C insurers; regulated environment, audit logs required."

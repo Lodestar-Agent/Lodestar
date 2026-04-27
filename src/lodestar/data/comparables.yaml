@@ -1,0 +1,129 @@
+# Lodestar comparables dataset
+#
+# These are AI-native companies whose pricing approaches are referenced by
+# the Lodestar agent when it builds the "Comparable Companies" section of
+# a memo.
+#
+# Rules for entries:
+# 1. Only include public information. No leaks, no inside knowledge.
+# 2. Use ranges, not specific ACVs, unless the company has publicly
+#    disclosed exact numbers (e.g., a published price page).
+# 3. Cite at least one public source per entry (link, podcast, blog post).
+# 4. Keep `lessons` to 1-2 sentences. The agent uses this verbatim.
+#
+# Contributions welcome via PR. See CONTRIBUTING.md.
+
+companies:
+  - name: Cursor
+    category: developer-tools
+    buyer: developer (PLG into team)
+    motion: plg
+    ai_role: augments
+    pricing_shape: per-seat with usage tiers
+    public_pricing: "Pro $20/user/month; Business $40/user/month"
+    lessons: >
+      Power users can generate 100x the inference load of median users,
+      which makes pure per-seat pricing painful at the COGS layer.
+      Cursor's tiered model is a hedge — seats anchor the budget,
+      usage caps protect margin.
+    sources:
+      - https://cursor.com/pricing
+
+  - name: GitHub Copilot
+    category: developer-tools
+    buyer: developer (PLG and enterprise)
+    motion: plg + enterprise
+    ai_role: augments
+    pricing_shape: per-seat
+    public_pricing: "Individual $10/month; Business $19/user/month; Enterprise $39/user/month"
+    lessons: >
+      The reference price ceiling for "AI assistant for developers." Most
+      developer-tool startups must price above or below this anchor with
+      a clear story for why.
+    sources:
+      - https://github.com/features/copilot/plans
+
+  - name: Harvey
+    category: legal
+    buyer: law firm management
+    motion: enterprise
+    ai_role: augments
+    pricing_shape: enterprise contracts (reportedly seat-based with platform fee)
+    public_pricing: "Not public; reported six-to-seven-figure ACVs"
+    lessons: >
+      Firms resist per-action pricing because it complicates their own
+      billing to clients. Platform-fee + seats is a workaround that
+      maps cleanly onto how firms already buy software.
+    sources:
+      - https://www.harvey.ai/
+
+  - name: Decagon
+    category: customer-support
+    buyer: head of CX / VP support
+    motion: enterprise
+    ai_role: replaces
+    pricing_shape: outcome-based (per resolution)
+    public_pricing: "Not public; outcome-oriented contracts"
+    lessons: >
+      Support is a category where outcome metrics (resolved tickets) are
+      relatively unambiguous and easy to attribute to the AI. This makes
+      it one of the cleanest fits for true outcome-based pricing.
+    sources:
+      - https://decagon.ai/
+
+  - name: Sierra
+    category: customer-support
+    buyer: head of CX / VP support
+    motion: enterprise
+    ai_role: replaces
+    pricing_shape: outcome-based (per resolution / per conversation)
+    public_pricing: "Not public; outcome-oriented contracts"
+    lessons: >
+      Sierra has been public about charging only for resolved
+      conversations. A clean reference architecture for outcome-based
+      pricing in agent-led support.
+    sources:
+      - https://sierra.ai/
+
+  - name: EvenUp
+    category: legal (personal injury)
+    buyer: plaintiff law firms
+    motion: enterprise
+    ai_role: augments
+    pricing_shape: per-case
+    public_pricing: "Not public; per-demand-letter pricing"
+    lessons: >
+      Per-case pricing aligns naturally with how the buyer monetizes:
+      law firms recover on contingency, so paying per case is intuitive
+      and budgeting-friendly.
+    sources:
+      - https://www.evenup.law/
+
+  - name: Cresta
+    category: customer-support / sales-enablement
+    buyer: contact-center operations
+    motion: enterprise
+    ai_role: augments
+    pricing_shape: hybrid (platform + usage)
+    public_pricing: Not public
+    lessons: >
+      Hybrid pricing in contact-center AI: platform fee for the
+      always-on coaching layer, usage component for measurable
+      productivity lift. Useful template for augment-heavy products.
+    sources:
+      - https://cresta.com/
+
+  - name: Glean
+    category: enterprise-search
+    buyer: IT / knowledge management
+    motion: enterprise
+    ai_role: augments
+    pricing_shape: per-seat
+    public_pricing: Not public
+    lessons: >
+      Enterprise search is a horizontal product where per-seat still
+      works because the value is "everyone needs it." Counter-example
+      to the seat-pricing-is-dead thesis when the AI is universally
+      consumed rather than concentrated in a workflow.
+    sources:
+      - https://www.glean.com/
